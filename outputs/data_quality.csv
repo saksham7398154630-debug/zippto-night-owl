@@ -1,0 +1,9 @@
+issue,rows,fix,before,after
+UTC timestamps,102224,+5:30 to IST,340249,340249
+Unparseable timestamps,0,dropped,340249,340249
+City spellings (stores file),0,"trim, case, alias map",28,28
+Refunds as negative rows,10128,"moved to refunds table, joined by order_id",340249,330121
+Duplicate orders,3579,keep one per order_id,330121,326542
+Duplicate refund rows,123,drop duplicate refund IDs and link using parent order ID,10128,10005
+Test orders,900,dropped,326542,325642
+Not delivered (statuses: see README),8661,dropped,325642,316981

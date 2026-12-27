@@ -1,0 +1,39 @@
+
+{
+  "files": {
+    "orders": "orders*.csv",
+    "assign": "*assign*.csv",
+    "stores": "*store*.csv"
+  },
+  "columns": {
+    "order_id": ["order_id"],
+    "user_id": ["customer_id"],
+    "store_id": ["store_id"],
+    "ts": ["created_at"],
+    "tz": ["timezone", "tz"],
+    "delivered_ts": ["delivered_at"],
+    "minutes": ["delivered_minutes"],
+    "promised": ["promised_minutes"],
+    "status": ["status"],
+    "gmv": ["gmv"],
+    "discount": ["discount"],
+    "fee": ["delivery_fee"],
+    "city": ["city"],
+    "test": ["is_test"],
+    "group": ["experiment_group"]
+  },
+  "city_aliases": {
+    "bengaluru": "Bengaluru",
+    "bangalore": "Bengaluru",
+    "blr": "Bengaluru",
+    "bombay": "Mumbai",
+    "gurgaon": "Gurugram",
+    "hyderabad": "Hyderabad",
+    "hyd": "Hyderabad"
+  },
+  "delivered_values": ["delivered"],
+  "treatment_values": ["free_delivery"],
+  "gross_margin_pct": 0.22,
+  "packaging_per_order": 7.0,
+  "night_store_cost_per_store_night": 2300.0
+}
